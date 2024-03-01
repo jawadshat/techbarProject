@@ -56,7 +56,7 @@
         top: 0;
         right: -500px;
         height: 100vh;
-        width: 45vw;
+        width: 60vw;
         background-color: white;
         padding-top: 60px;
         margin-right: 0%;
@@ -327,16 +327,27 @@
     }
 
     footer {
-        height: 70vh;
+        height: auto;
+    }
+    .footer-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
     }
 
     #footer h1 {
-        color: rgb(9, 8, 8);
+        color: rgb(7, 5, 5);
     }
 
     .first-footer-column h2 {
         font-size: 1.5rem;
         margin-left: 3%;
     }
-
+    .first-footer-column a button {
+        margin-left: 3%;
+    }
+    .second-footer-column{
+        margin-top: 4%;
+    }
 }
