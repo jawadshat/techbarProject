@@ -1,0 +1,51 @@
+#contact-banner-content{
+    background-image: url("../assets/contactbanner.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 50vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    /* color: white; */
+    padding: 10%;
+    color: white;
+ }
+ #contact-banner-content h2{
+     color: white;
+     font-weight: 600;
+ }
+ #contact-content{
+    margin-top: 4%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+ }
+ #contact-get-in-touch{
+    width: 40%;
+ }
+ #contact-map{
+    width: 60%;
+ }
+ .margin-get-in-touch{
+   margin-left: 10%;
+ }
+ #contact-map iframe{
+    margin-left: 1%;
+ }
+ #contact-get-in-touch h4{
+    margin: 6% 0%;
+ }
+ #contact-get-in-touch li {
+        list-style: none;
+ }
+ #contact-get-in-touch li p i{
+  margin-right: 3%;
+}
+#contact-get-in-touch li a{
+   color: black;
+   text-decoration: none;
+  }

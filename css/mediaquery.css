@@ -1,0 +1,342 @@
+@media (min-width: 769px) and (max-width: 1025px) {
+    .hero-content {
+        font-size: 3rem;
+    }
+
+    #hero-img {
+        height: auto;
+    }
+
+    /* repair section  */
+
+    #iphone-repair-img {
+        height: auto;
+    }
+
+    .repair-text {
+        height: auto;
+        margin: 2% 0% 0% 3%;
+    }
+
+    .repair-text p {
+        line-height: 120%;
+        font-size: 1rem;
+    }
+
+    .repair-individual-image {
+        height: auto;
+    }
+
+    /* spare section   */
+
+    .spare-individual-inputs {
+        width: 90vw;
+        margin-left: 4%;
+    }
+
+    /* form section  */
+    #form-Submit {
+        margin-top: 4%;
+    }
+}
+
+/* for mini ipad or mini table devices  */
+@media (max-width: 768px) {
+    #header {
+        display: block;
+        z-index: 999;
+    }
+
+    #navbar {
+        top: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        position: fixed;
+        top: 0;
+        right: -500px;
+        height: 100vh;
+        width: 45vw;
+        background-color: white;
+        padding-top: 60px;
+        margin-right: 0%;
+        box-shadow: 0px 20px 15px rgba(0, 0, 0, 0.864);
+        z-index: 999;
+    }
+
+    #navbar li {
+        margin-top: 5%;
+        padding: 15px 20px;
+    }
+
+    #navbar.active {
+        right: 0px;
+        transition: 0.3s ease;
+    }
+
+    #navbar li a.active::after,
+    #navbar li a:hover::after {
+        bottom: 2px;
+        left: 20px;
+    }
+
+    #mobile {
+        display: flex;
+        right: 5%;
+        position: absolute;
+        bottom: 40%;
+        margin-right: 8px;
+    }
+
+    #mobile i {
+        padding-left: 20px;
+    }
+
+    #navbar #close {
+        text-decoration: none;
+        color: black;
+        position: absolute;
+        top: 4%;
+        right: 6%;
+        display: flex;
+    }
+
+    /* hero section  */
+
+    #hero-img {
+        display: none;
+    }
+
+    .hero-image-main {
+        width: 0vw;
+    }
+
+    .hero-content {
+        margin: 0%;
+        width: 100vw;
+        height: 70vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-image: url(../assets/feature-images/hero.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .learn-more {
+        margin-right: 33%;
+        border: 0px;
+    }
+
+    /* repair section  */
+
+    .repair-content {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .repair-text {
+        width: 90vw;
+        height: auto;
+
+    }
+
+    .repair-image {
+        width: 100vw;
+    }
+
+    .repair-individual-image {
+        width: 90vw;
+        height: 70vh;
+    }
+
+    #iphone-repair-img {
+        height: auto;
+    }
+
+    .repair-individual-image {
+        height: auto;
+    }
+
+    /* spare parts section   */
+
+    .spare-individual-inputs {
+        width: 90vw;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    /* form section  */
+    .form {
+        width: 100vw;
+        height: 95vh;
+    }
+
+    .form-content {
+        height: 75vh;
+        width: 90vw;
+    }
+
+    .form-customer-support {
+        padding: 3% 0% 0% 2%;
+        font-size: large;
+    }
+
+    .form-description {
+        /* margin-bottom: 10%; */
+        padding-left: 2%;
+    }
+
+    .form-description input {
+        height: 15vh;
+    }
+
+    .form-terms-condition {
+        margin-bottom: 30%;
+    }
+
+    #form-Submit {
+        font-size: 1rem;
+
+    }
+
+    /* footer  */
+
+    footer {
+        height: 85vh;
+    }
+}
+
+/* for mobile screens */
+
+@media (min-width: 280px) and (max-width: 620px) {
+
+    /* hero section   */
+    .hero-content {
+        height: 60vh;
+    }
+
+    .learn-more {
+        margin-right: 53%;
+    }
+
+    /* repair section  */
+
+    .repair-service-heading h1 {
+        font-size: 2.5rem;
+    }
+
+    #iphone-repair-img {
+        height: 50vh;
+    }
+
+    .repair-individual-image {
+        height: auto;
+    }
+
+    .repair-text p {
+        font-size: 1rem;
+    }
+
+    /* spare parts section  */
+
+    .spare-individual-inputs {
+        margin-right: 3%;
+    }
+
+    /* gadget section  */
+
+    .gadget-container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .gadget-img {
+        width: 70vw;
+    }
+
+    /* blog  */
+
+    #blog-individual-content p {
+        width: 65vw;
+    }
+
+    .view-more a {
+        font-size: large;
+    }
+
+    /* form  */
+    .form-content {
+        height: 80vh;
+    }
+
+    #form-img {
+        display: none;
+
+    }
+
+    .form-customer-support {
+        width: 100vw;
+        padding-left: 3%;
+
+    }
+
+    .form-customer-support p {
+        font-size: medium;
+    }
+
+    .form-input {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        width: 80vw;
+    }
+
+    .form-name-input input {
+        width: 70vw;
+    }
+
+    .form-email-input input {
+        width: 70vw;
+    }
+
+    .form-description {
+        padding-left: 0%;
+    }
+
+    .form-description input {
+        width: 80vw;
+    }
+
+    .form-terms-condition {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .form-terms-condition {
+        margin-bottom: 10%;
+        width: 90vw;
+    }
+
+    #form-Submit {
+        padding: 3% 6% 3% 6%;
+        margin-top: 1%;
+        margin-left: 2%;
+    }
+
+    footer {
+        height: 70vh;
+    }
+
+    #footer h1 {
+        color: rgb(9, 8, 8);
+    }
+
+    .first-footer-column h2 {
+        font-size: 1.5rem;
+        margin-left: 3%;
+    }
+
+}

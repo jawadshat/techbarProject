@@ -1,0 +1,33 @@
+#support-banner-content{
+    background-image: url("../assets/supportbanner.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 50vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10%;
+    color: white;
+ }
+ #support-banner-content h2{
+     color: white;
+     font-weight: 600;
+ }
+ .policy {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+ }
+ .policy p{
+   margin-top: 2%;
+ }
+ .policy a{
+    text-decoration: none;
+    color: black;
+    font-style: italic;
+    font-size: x-large;
+ }
