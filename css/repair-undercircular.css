@@ -1,0 +1,160 @@
+/* quality pages under circular pages  styling*/
+
+/* premium quality page style  */
+
+
+.premium-heading{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin: 4% 0%;
+   color: #0496c7;
+   font-weight: 400;
+}
+.first-para{
+    margin: 2% 2%;
+    font-weight: 200;
+}
+ p a{
+     font-weight: 200;
+     text-decoration: none;
+     color: #0496c7;
+ }
+ .other-pages-link-image-content{
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     margin: 2% 0%;
+ }
+ .other-pages-link-image-content a{
+    text-decoration: none;
+    color: black;
+ }
+ .other-pages-link-image-content p{
+ font-weight: 200;
+ margin: 2% 2%;
+
+ }
+ .indiviual-content-and-img{
+     width: 40vw;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+ }
+ .logo-image{
+   margin-left: 9%;
+ } 
+
+ /* best price page styling  */
+
+ .conpetitor-heading{
+    margin: 4% 0%;
+    font-weight: 150;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+
+ /* 
+ lifetime warranty page styling  */
+ .warranty-summary-div{
+   margin: 1% 0% 1% 4%;
+ }
+ .warranty-summary-div h1{
+    color: #0496c7;
+    font-weight: 200;
+ }
+ .warranty-summary-div ol{
+    list-style-type: decimal;
+    font-weight: 200;
+    margin: 2% 0%;
+ }
+ .warranty-summary-div SPAN{
+    color: #0496c7;
+ }
+ .warranty-summary-div p{
+    font-weight: 200;
+    /* margin-left: 1%; */
+    width: 90vw;
+ }
+ .pickup-device{
+    color: grey;
+ }
+
+/* review page styling  */
+
+.review-heading{
+   padding: 4% 0% 4% 4%;
+   color: #0496c7;
+   font-weight: 400;
+   background-color: rgba(0, 0, 0, 0.11);
+}
+.review-content{
+   margin: 3% 0% 2% 4%;
+}
+.review-content h2{
+   font-weight: 300;
+   margin-bottom: 2%;
+}
+.review-content h3{
+   font-weight: 300;
+}
+.review-content p{
+   font-weight: 200;
+   margin-top: 2%;
+   margin-right: 4%;
+}
+.review-customer-img{
+   width: 10vw;
+   height: auto;
+   border-radius: 50%;
+   margin-bottom: 1%;
+}
+.our-features h2{
+   font-weight: 200;
+}
+.our-features p{
+  margin: 2% 4% 2% 0%;
+}
+.our-features{
+   font-weight: 200;
+   margin-top: 4%;
+   margin-left: 4%;
+}
+.our-feature-img{
+   width: 80vh;
+   height: 60vh;
+   margin: 2% 0% 2% 0%;
+}
+.link-pages{
+  font-size: 2rem;
+  font-weight:200;
+  text-decoration: none;
+  color: black;
+}
+
+
+ /* media queries  */
+
+ @media (max-width: 768px) {
+   .review-customer-img{
+      width: 15vw;
+      height: auto;
+   }
+ }
+
+ @media (min-width: 280px) and (max-width: 620px) {
+    .other-pages-link-image-content{
+       flex-direction: column;
+    }
+    .indiviual-content-and-img{
+        width: 80vw;
+    }
+
+    /* review  */
+    .review-customer-img{
+      width: 20vw;
+      height: auto;
+   }
+ }

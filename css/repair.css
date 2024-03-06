@@ -1,0 +1,186 @@
+#repair-fixed-heading {
+    color: #0496c7;
+}
+
+#repair-container a {
+    text-decoration: none;
+    color: black;
+    margin: 2% 1% 2% 1%;
+}
+
+#repair-individual-content h4 {
+    margin-top: 2%;
+    margin-left: 3%;
+}
+
+#repair-individual-content:hover {
+    box-shadow: 0 15px 15px rgba(0, 0, 0, 0.09);
+
+}
+
+.repair-info-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0% 0% 2% 2%;
+    padding: 3% 5% 3% 5%;
+    background: linear-gradient(to right, #295a8f, rgba(0, 0, 0, 0.915));
+    border-radius: 50px;
+    color: white;
+    border: 0px;
+}
+
+
+/* circular pages repair page styling  */
+
+.get-prices-heading h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #0496c7;
+    margin:2% 0% ;
+    font-weight: 400;
+    font-size: 2.3rem;
+}
+
+.circular-pages-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3%;
+    /* width: 100vw; */
+}
+
+.circular-img {
+    width: 22vw;
+}
+
+.get-fixed-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.item-image {
+    width: 60vw;
+}
+
+.item-img {
+    height: 70vh;
+}
+
+.fixed-item-content {
+    margin-top: 2%;
+}
+
+.table {
+    width: 40vw;
+   margin: 0% 1%;
+}
+
+.table h3 {
+    margin-top: 1%;
+    color: #0496c7;
+}
+
+.price-table th {
+    border: 2px solid black;
+    padding: 1%;
+    width: 45vw;
+}
+
+.price-table td {
+    border: 2px solid black;
+    padding: 1%;
+}
+
+.call-link {
+    text-decoration: none;
+    color: black;
+}
+
+
+
+/* media queries  */
+@media (max-width: 1024px) {
+    .get-fixed-content {
+        flex-direction: column;
+    }
+    .item-image {
+        width: 100vw;
+    }
+    .item-img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 90vw;
+        height: 60vh;
+        margin-left: 4%;
+    }
+
+    .table {
+        width: 90vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .table p {
+        margin-left: 4%;
+    }
+}
+
+/* for ipad mini or mini tablets  */
+@media (max-width: 768px) {
+    .circular-pages-image {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .circular-img {
+        width: 60vw;
+    }
+
+    .get-fixed-content {
+        flex-direction: column;
+    }
+
+    .item-image {
+        width: 100vw;
+    }
+
+    .item-img {
+        width: 92vw;
+        height: 60vh;
+        /* margin-left: 4%; */
+    }
+
+    .table {
+        width: 90;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .table p {
+        margin-left: 4%;
+    }
+}
+
+/* for mobile screens  */
+
+@media (min-width: 280px) and (max-width: 620px) {
+    .item-image {
+        width: 100vw;
+    }
+    .item-img {
+        width: 90vw;
+        height: auto;
+    }
+
+    .table p {
+        font-size: 0.9rem;
+    }
+}

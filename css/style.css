@@ -255,6 +255,7 @@ body {
 
 .gadget-img {
     width: 25vw;
+    padding-right: 2%;
 }
 
 .gadget-individual-content {
@@ -288,7 +289,7 @@ body {
     font-style: italic;
     font-size: xx-large;
     color: black;
-    margin-top: 2%;
+    margin-top: 3%;
 }
 
 /* blog end  */
@@ -338,6 +339,7 @@ body {
 
 .form-description {
     padding-left: 4%;
+    margin-bottom: 3%;
 }
 
 .form-description input {
@@ -347,6 +349,7 @@ body {
 
 .form-terms-condition {
     padding-left: 5%;
+    margin-bottom: 3%;
     width: 70vw;
     display: flex;
     flex-direction: row;
@@ -356,10 +359,6 @@ body {
 .form-terms-condition a {
     color: black;
 }
-
-/* #Faq-link {
-    padding-left: 6%;
-} */
 
 #form-Submit {
     padding: 12% 17% 12% 17%;
