@@ -179,11 +179,13 @@
         width: 90vw;
         height: auto;
     }
-
-    .table {
-        width: 85vw;
+    .table{
+       width:85vw; 
     }
     .table p {
         font-size: 0.9rem;
+    }
+    .get-prices-heading h2 {
+      margin-left: 2%;
     }
 }

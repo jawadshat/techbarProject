@@ -26,11 +26,38 @@
    margin-top: 2%;
    font-weight: 200;
  }
+ .support-links-button{
+   margin-left: 2%;
+   padding: 2% 4% 2% 4%;
+   background: linear-gradient(to right, #295a8f, rgba(0, 0, 0, 0.915));
+   border: 0%;
+   border-radius: 50px;
+   margin-bottom: 1%;
+ }
  .policy a{
     text-decoration: none;
-    color: black;
+    color: white;
     font-style: italic;
     font-size: x-large;
    font-weight: 300;
+ }
 
+ @media (min-width: 280px) and (max-width: 620px) {
+   .policy {
+      display: flex;
+      justify-content: flex-start;
+      align-items: start;
+   }
+   .policy p{
+     justify-content: flex-start;
+     margin-left: 3%;
+    }
+    .support-links-button{
+      width: 50vw;
+      padding: 2% 4% 2% 4%;
+   }
+    .policy a{
+      justify-content: flex-start;
+     margin-left: 3%;
+   }
  }
