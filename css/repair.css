@@ -157,7 +157,7 @@
     }
 
     .table {
-        width: 90;
+        width: 90vw;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -180,6 +180,9 @@
         height: auto;
     }
 
+    .table {
+        width: 85vw;
+    }
     .table p {
         font-size: 0.9rem;
     }
